@@ -1,0 +1,3 @@
+tail bound: Nicolas-Robin gives tau(m) <= 8452.3 for m <= 2X+2K0; need <= 2K0=10000: True
+n=63623239680: FAILS at k=42 tau=256
+NOT OK

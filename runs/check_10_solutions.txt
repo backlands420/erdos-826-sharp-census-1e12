@@ -1,0 +1,12 @@
+tail bound: Nicolas-Robin gives tau(m) <= 8452.3 for m <= 2X+2K0; need <= 2K0=10000: True
+n=1: tau(n+k)<=2k for all k<=5000; equality at k=[1]
+n=2: tau(n+k)<=2k for all k<=5000; equality at k=[1]
+n=4: tau(n+k)<=2k for all k<=5000; equality at k=[1, 2]
+n=6: tau(n+k)<=2k for all k<=5000; equality at k=[1, 2]
+n=12: tau(n+k)<=2k for all k<=5000; equality at k=[1, 2]
+n=36: tau(n+k)<=2k for all k<=5000; equality at k=[1, 2, 4]
+n=60: tau(n+k)<=2k for all k<=5000; equality at k=[1, 2, 3]
+n=72: tau(n+k)<=2k for all k<=5000; equality at k=[1, 2, 3]
+n=420: tau(n+k)<=2k for all k<=5000; equality at k=[1, 2, 3, 4]
+n=4062240: tau(n+k)<=2k for all k<=5000; equality at k=[1, 2, 12]
+ALL OK
